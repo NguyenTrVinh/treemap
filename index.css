@@ -1,0 +1,41 @@
+body {
+  text-align: center;
+  background-color: #fff
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+#description {
+ font-size: 20px;
+ padding: 0;
+}
+
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 8px;
+  font-size: 13px;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  max-width: 30vw;
+  font-size: 16px;
+  
+}
+
+.cell:hover{
+  
+  stroke: black;
+  
+}
+
+#legend {
+  padding: 20px
+}
